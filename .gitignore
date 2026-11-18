@@ -1,0 +1,14 @@
+*.log
+*.sql
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+node_modules/
+vendor/
+
+# project-continuity:start
+# Local drafts are never project history.
+.ai/*.draft.md
+# project-continuity:end
+.phpunit.result.cache

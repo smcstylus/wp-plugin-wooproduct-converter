@@ -1,0 +1,541 @@
+# Copyright (C) 2026 Mihai Calin Simion
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMCStylus WooProduct Converter 1.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smcstylus-wooproduct-converter\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-22T13:18:24+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: smcstylus-wooproduct-converter\n"
+
+#. Plugin Name of the plugin
+#: smcstylus-wooproduct-converter.php
+#: smcstylus-wooproduct-converter.php:33
+#: smcstylus-wooproduct-converter.php:203
+msgid "SMCStylus WooProduct Converter"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: smcstylus-wooproduct-converter.php
+msgid "https://github.com/smcstylus/wp-plugin-wooproduct-converter"
+msgstr ""
+
+#. Description of the plugin
+#: smcstylus-wooproduct-converter.php
+msgid "Converts variable WooCommerce products into simple products, one per colour, with WPML (EN/RO) support, an internal products-only backup and linked translations."
+msgstr ""
+
+#. Author of the plugin
+#: smcstylus-wooproduct-converter.php
+msgid "Mihai Calin Simion"
+msgstr ""
+
+#. Author URI of the plugin
+#: smcstylus-wooproduct-converter.php
+msgid "https://smcstylus.com"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:34
+msgid "SMC Products"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:44
+msgid "Converted product links"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:45
+msgid "Product links"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:53
+#: smcstylus-wooproduct-converter.php:1509
+msgid "Already converted products"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:54
+msgid "Existing converted"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:84
+msgid "Another conversion or restore is still running. Wait for it to finish."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:124
+msgid "Products marked as draft again:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:126
+msgid "No products to mark as draft."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:162
+msgid "Duplicate products deleted:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:164
+msgid "No duplicates found."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:178
+msgid "Variable products published:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:180
+msgid "No draft variable product found to publish."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:205
+msgid "Test"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:206
+msgid "Conversion"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:207
+msgid "Other"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:212
+msgid "Testing and simulation"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:215
+msgid "List variable products (EN + RO)"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:219
+msgid "Dry run (simulation)"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:223
+msgid "Dry run with debug output"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:225
+msgid "Note: both dry runs simulate the conversion without changing any data."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:229
+msgid "Conversion actions"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:232
+msgid "Run the conversion"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:232
+msgid "Are you sure you want to run the conversion? Make sure you have a backup!"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:234
+msgid "Are you sure you want to delete the duplicate simple products (same colour and same parent)?"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:236
+msgid "Delete duplicate simple products"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:238
+msgid "Are you sure you want to delete all derived simple products (EN and RO)?"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:240
+msgid "Delete derived simple products (EN and RO)"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:242
+msgid "Are you sure you want to publish all converted variable products, EN and RO (now drafts)?"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:244
+msgid "Publish variable products EN + RO (draft)"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:249
+msgid "Other actions"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:252
+msgid "Create a products backup"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:254
+msgid "Restore the latest products backup? Every product (with its meta, categories and translation links) goes back to the state in the file; products created after the backup disappear. A copy of the current state is saved first."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:256
+msgid "Restore SQL backup (products only)"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:258
+msgid "Backups are kept in <strong>wp-content/uploads/smc-wooproduct-converter-backups/</strong>, a folder closed to the web. If the automatic restore fails, import the latest file by hand (for example with wp db import)."
+msgstr ""
+
+#. translators: 1: file name, 2: size
+#: smcstylus-wooproduct-converter.php:259
+#, php-format
+msgid "Latest backup: %1$s (%2$s)"
+msgstr ""
+
+#. translators: 1: file name, 2: size
+#: smcstylus-wooproduct-converter.php:259
+msgid "There is no backup yet."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:261
+msgid "Are you sure you want to mark all original variable products, EN and RO, as draft again?"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:263
+msgid "Mark all converted variable products as draft"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:265
+msgid "Are you sure you want to delete all variable products, EN and RO, that were set to draft?"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:267
+msgid "Delete variable products EN + RO (draft)"
+msgstr ""
+
+#. translators: %d: number of files
+#: smcstylus-wooproduct-converter.php:330
+#, php-format
+msgid "%d old backup file(s) in wp-content/ could not be moved and can be downloaded from the web. Move or delete them by hand."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:413
+#: smcstylus-wooproduct-converter.php:424
+#: smcstylus-wooproduct-converter.php:478
+msgid "Backup error:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:413
+msgid "Could not create the backup folder."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:424
+#: smcstylus-wooproduct-converter.php:462
+msgid "Could not write the backup file."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:488
+msgid "Products backup saved:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:677
+msgid "Dry run: products that will be created"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:685
+#, php-format
+msgid "Debug: detected language for %1$s: %2$s"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:685
+msgid "undefined"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:690
+#, php-format
+msgid "Skipped: %s — language is not EN"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:703
+#, php-format
+msgid "Debug: available attributes for product %1$s: %2$s"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:703
+msgid "No attribute"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:727
+#, php-format
+msgid "Skipped: %s — no colour attribute"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:734
+#, php-format
+msgid "Debug: colour key for product %1$s: %2$s (taxonomy: %3$s)"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:734
+#: smcstylus-wooproduct-converter.php:929
+msgid "Yes"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:734
+#: smcstylus-wooproduct-converter.php:929
+msgid "No"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:755
+#, php-format
+msgid "Debug: colour terms for product %1$s: %2$s"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:755
+msgid "No term"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:762
+#, php-format
+msgid "no value in attribute %s"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:765
+msgid "it has no variations"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:768
+#, php-format
+msgid "the variations have no values for %s"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:771
+#, php-format
+msgid "Skipped: %1$s — %2$s"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:797
+#, php-format
+msgid "Debug: existing product found - colour: %1$s, language: %2$s, ID: %3$d"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:804
+#, php-format
+msgid "Debug: processing term %1$s for product %2$s"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:810
+#, php-format
+msgid "Skipped (EN already exists): %s"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:822
+msgid "variable product"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:831
+#, php-format
+msgid "Debug: term found for %1$s (ID: %2$d, taxonomy: %3$s)"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:834
+#, php-format
+msgid "Debug: term %1$s was NOT found in taxonomy %2$s"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:842
+#, php-format
+msgid "Debug: term meta for %1$s (ID: %2$d):"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:880
+#, php-format
+msgid "Debug: variation meta for %1$s (variation ID: %2$d):"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:887
+#, php-format
+msgid "Debug: image selected for %1$s: ID %2$s"
+msgstr ""
+
+#. translators: the placeholders are product names, attribute keys, IDs or counts shown in the report.
+#: smcstylus-wooproduct-converter.php:887
+msgid "None"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:900
+msgid "no image"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:929
+msgid "Visible"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:929
+msgid "Taxonomy"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:933
+msgid "no tags"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:935
+msgid "no categories"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:951
+msgid "Image:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:952
+msgid "Attributes:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:952
+msgid "no attributes"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:953
+msgid "Tags:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:954
+msgid "Categories:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1223
+msgid "Dry run completed"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1223
+msgid "Conversion finished"
+msgstr ""
+
+#. translators: %d: number of products
+#: smcstylus-wooproduct-converter.php:1224
+#, php-format
+msgid "%d products converted."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1231
+msgid "Conversion error:"
+msgstr ""
+
+#. translators: %d: number of products
+#: smcstylus-wooproduct-converter.php:1262
+#, php-format
+msgid "EN and RO variable products deleted: %d"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1264
+msgid "No variable product to delete."
+msgstr ""
+
+#. translators: 1: deleted products, 2: products kept because they were sold or could not be deleted
+#: smcstylus-wooproduct-converter.php:1288
+#, php-format
+msgid "Derived products deleted: %1$d. Kept: %2$d."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1319
+msgid "Could not read the backup file."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1330
+msgid "The backup file is not in the format of this version."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1339
+msgid "The backup belongs to a site with another table prefix."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1351
+msgid "The backup file contains a statement that is not allowed."
+msgstr ""
+
+#. translators: %d: statement number
+#: smcstylus-wooproduct-converter.php:1355
+#, php-format
+msgid "Statement %d failed."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1360
+msgid "The backup file looks incomplete."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1378
+msgid "No backup file found."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1392
+msgid "Could not save a copy of the current products before restoring."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1404
+msgid "Backup restored:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1409
+msgid "Backup restore error:"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1409
+msgid "Nothing was changed."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1470
+msgid "Simple products derived from variable products"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1473
+msgid "No saved links."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1478
+msgid "Edit"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1512
+msgid "There are no simple products converted yet."
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1514
+msgid "Title"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1514
+msgid "Colour"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1514
+msgid "Language"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1514
+msgid "Parent"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1514
+msgid "Date"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1550
+msgid "Variable products found (EN + RO)"
+msgstr ""
+
+#: smcstylus-wooproduct-converter.php:1563
+msgid "No variable product found."
+msgstr ""
