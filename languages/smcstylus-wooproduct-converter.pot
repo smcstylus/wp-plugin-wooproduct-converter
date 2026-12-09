@@ -1,8 +1,8 @@
-# Copyright (C) 2026 Mihai Calin Simion
+# Copyright (C) 2026 Mihai-Călin SIMION
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: SMCStylus WooProduct Converter 1.1.1\n"
+"Project-Id-Version: SMCStylus WooProduct Converter 1.1.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smcstylus-wooproduct-converter\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -33,12 +33,12 @@ msgstr ""
 
 #. Author of the plugin
 #: smcstylus-wooproduct-converter.php
-msgid "Mihai Calin Simion"
+msgid "Mihai-Călin SIMION"
 msgstr ""
 
 #. Author URI of the plugin
 #: smcstylus-wooproduct-converter.php
-msgid "https://smcstylus.com"
+msgid "https://www.smcstylus.com"
 msgstr ""
 
 #: smcstylus-wooproduct-converter.php:34

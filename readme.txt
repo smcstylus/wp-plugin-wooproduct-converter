@@ -4,7 +4,7 @@ Tags: woocommerce, products, variable products, wpml, conversion
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +25,9 @@ Back up your database before running a conversion.
 3. Open SMC Products in the admin menu, create a backup on the Other tab and run a dry run on the Test tab.
 
 == Changelog ==
+
+= 1.1.2 =
+* Changed: author identity and contact details (name Mihai-Călin SIMION, smcstylus@gmail.com, www.smcstylus.com); single author. No change in behaviour.
 
 = 1.1.1 =
 * Licence changed from MIT to GPLv2 or later, the licence of WordPress. No change in behaviour.

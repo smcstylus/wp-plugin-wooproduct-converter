@@ -3,20 +3,20 @@
  * Plugin Name:       SMCStylus WooProduct Converter
  * Plugin URI:        https://github.com/smcstylus/wp-plugin-wooproduct-converter
  * Description:       Converts variable WooCommerce products into simple products, one per colour, with WPML (EN/RO) support, an internal products-only backup and linked translations.
- * Version:           1.1.1
+ * Version:           1.1.2
  * Requires at least: 6.5
  * Tested up to:      7.1
  * Requires PHP:      7.4
- * Author:            Mihai Calin Simion
- * Author URI:        https://smcstylus.com
+ * Author:            Mihai-Călin SIMION
+ * Author URI:        https://www.smcstylus.com
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       smcstylus-wooproduct-converter
  * Domain Path:       /languages
  *
  * @package   SMCStylusWooProductConverter
- * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
- * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai-Călin SIMION
  * @license   GPL-2.0-or-later, see the LICENSE file
  * @link      https://github.com/smcstylus/wp-plugin-wooproduct-converter
  */

@@ -1,16 +1,16 @@
 # SMCStylus WooProduct Converter translation template.
-# Copyright (C) 2026 Mihai Calin Simion
+# Copyright (C) 2026 Mihai-Călin SIMION
 # This file is distributed under the GPL-2.0-or-later licence.
-# Mihai Calin Simion <simion.mihai.calin@gmail.com>, 2026.
+# Mihai-Călin SIMION <smcstylus@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: SMCStylus WooProduct Converter 1.1.1\n"
+"Project-Id-Version: SMCStylus WooProduct Converter 1.1.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smcstylus-"
 "wooproduct-converter\n"
 "POT-Creation-Date: 2026-11-22T13:18:24+00:00\n"
 "PO-Revision-Date: 2026-11-18 09:04+0200\n"
-"Last-Translator: Mihai Calin Simion <simion.mihai.calin@gmail.com>\n"
+"Last-Translator: Mihai-Călin SIMION <smcstylus@gmail.com>\n"
 "Language-Team: Romanian\n"
 "Language: ro_RO\n"
 "MIME-Version: 1.0\n"
@@ -38,13 +38,13 @@ msgstr "Convertește produsele variabile WooCommerce în produse simple, câte u
 
 #. Author of the plugin
 #: smcstylus-wooproduct-converter.php
-msgid "Mihai Calin Simion"
-msgstr "Mihai Calin Simion"
+msgid "Mihai-Călin SIMION"
+msgstr "Mihai-Călin SIMION"
 
 #. Author URI of the plugin
 #: smcstylus-wooproduct-converter.php
-msgid "https://smcstylus.com"
-msgstr "https://smcstylus.com"
+msgid "https://www.smcstylus.com"
+msgstr "https://www.smcstylus.com"
 
 #: smcstylus-wooproduct-converter.php:34
 msgid "SMC Products"
